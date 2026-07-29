@@ -1,14 +1,16 @@
-# e-lock-fractal-
-Fractal dimension converging to e (2.718) via exponential self-resonance
-# e-Lock Fractal — Dimension Locks to e ≈ 2.718
+# e-Lock Fractal — Archived Origin
 
-A self-similar fractal where the similarity dimension naturally converges to the base of the natural logarithm **e ≈ 2.71828** through exponential scaling and self-resonance.
+This repository preserves the initial public history of the e-Lock Fractal idea.
 
-## Key Idea
-- Scale factor per level: s = 1/e ≈ 0.367879
-- Effective branching tuned for resonance → dimension D = e in the continuous limit
-- Emerges as attractor when maximizing continuous compounding efficiency
+The maintained continuation is:
 
-## Convergence Simulation
-Simple Python script showing iterative convergence to e from different starting points.
+**[fold-math-e-lock](https://github.com/NOSOUP74/fold-math-e-lock)**
 
+## Status
+
+- Archived to avoid maintaining duplicate public repositories.
+- Original commits remain available in this repository's history.
+- The proposed convergence toward `e` remains a hypothesis until supported by a derivation, executable reproduction, and falsification tests.
+- No implementation or validated simulation was present when this repository was archived.
+
+This redirect preserves idea lineage without presenting duplicate text as independent evidence.
